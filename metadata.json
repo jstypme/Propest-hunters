@@ -1,0 +1,7 @@
+{
+  "name": "Pro Pest Hunters (PTY) Ltd",
+  "description": "A comprehensive pest control management system for admins and employees to track and manage jobs, featuring client booking, real-time updates, and QR code integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pest Patrol Pro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'media', // Enable automatic dark mode
+        theme: {
+          extend: {
+            colors: {
+              primary: '#4A7C59', // Rich Green
+              'primary-dark': '#3A6347',
+              'primary-light': '#6E9C7B',
+              accent: '#D97706', // Autumn Orange/Red
+              'accent-dark': '#B45309',
+              sky: '#38BDF8', // Sky Blue
+              'sky-dark': '#0EA5E9',
+              dark: '#4E423A', // Earthy Brown (Dark)
+              medium: '#6B5E54', // Earthy Brown (Medium)
+              light: '#FBF8F3', // Warm Off-White
+            },
+            boxShadow: {
+              '3d': '0 5px 15px rgba(0, 0, 0, 0.2), 0 2px 5px rgba(0, 0, 0, 0.15)',
+              '3d-dark': '0 8px 25px rgba(0, 0, 0, 0.3), 0 4px 10px rgba(0, 0, 0, 0.25)',
+              'inner-3d': 'inset 0 2px 4px 0 rgba(0, 0, 0, 0.2)',
+            }
+          },
+        },
+      }
+    </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js" integrity="sha512-jEnuDt6jfecCjUly/lM4PkvcinFUQRzAwCburhcb02ufocKuA2K_jgsziMiS4jsUClHcdkfQBChtIucHPI7pNA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "firebase/": "https://aistudiocdn.com/firebase@^12.4.0/",
+    "react-hot-toast": "https://aistudiocdn.com/react-hot-toast@^2.6.0",
+    "utils/": "./utils/"
+  }
+}
+</script>
+<style>
+  /* Hide number input arrows in WebKit browsers (Chrome, Safari) */
+  input[type=number]::-webkit-inner-spin-button, 
+  input[type=number]::-webkit-outer-spin-button { 
+    -webkit-appearance: none; 
+    margin: 0; 
+  }
+  /* Hide number input arrows in Firefox */
+  input[type=number] {
+    -moz-appearance: textfield;
+  }
+</style>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-light text-dark dark:bg-dark dark:text-light transition-colors duration-300">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
